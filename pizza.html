@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+table, th, td {border: 1px solid black;}
+</style>
+</head>
+<title>Pizza Order</title>
+<body>
+
+<h1>PIZZA by the SLICE - Order Form</h1>
+<h2>Personal Details</h2>
+Full Name:<br>
+<input type="text" name="fullname" required><br>
+Email:<br>
+<input type="email" name="email" required></br>
+Phone Number:<br>
+<input type="tel" name="phone" placeholder="Enter 7-11 Digits" required><br>
+Age:<br>
+<input type="number" name="age" required><br>
+<br>
+
+<h2>Pizza Size</h2>
+<input type="radio" value="Small">Small<br>
+<input type="radio" value="Medium">Medium<br>
+<input type="radio" value="Large">Large<br>
+<input type="radio" value="Extra Large">Extra Large<br>
+
+<h2>Crust Type</h2>
+<form>
+<select id="crusts" name="crusts">
+<option value="select">-- Choose a crust --</option>
+<option value="thin">Thin</option>
+<option value="thick">Thick</option>
+<option value="stuffed">Stuffed</option>
+<option value="glutenfree">Gluten-Free</option>
+</select>
+</form>
+
+<h2>Sauce</h2>
+<form>
+<select>
+<option value="tomato">Tomato</option>
+<option value="garlic">Garlic White</option>
+<option value="pesto">Pesto</option>
+<option value="barbeque">Barbeque</option>
+</select>
+</form>
+
+<h2>Toppings</h2>
+<input type="checkbox" value="cheese">Cheese<br>
+<input type="checkbox" value="pepperoni">Pepperoni<br>
+<input type="checkbox" value="mushrooms">Mushrooms<br>
+<input type="checkbox" value="onions">Onions<br>
+<input type="checkbox" value="bellpepper">Bell Pepper<br>
+<input type="checkbox" value="olives">Olives<br>
+<input type="checkbox" value="bacon">Bacon<br>
+<input type="checkbox" value="pineapple">Pineapple<br>
+
+<h2>Delivery Method</h2>
+<form>
+<input type="radio" value="home">Home Delivery<br>
+<input type="radio" value="store">Store Pickup<br>
+</form><br>
+
+Delivery Address<br>
+
+
+<h2>Special Request</h2>
+<br>
+
+Payment Details<br>
+Payment Method:
+
+<h2>Price Reference</h2>
+<table style="width:25%">
+<tr>
+<th>Size</th>
+<th>Base Price</th>
+<th>Extra Toppings (each)</th>
+</tr>
+<tr>
+<td>Small</th>
+<td>₱199</th>
+<td>+₱20</th>
+</tr>
+<tr>
+<td>Medium</td>
+<td>₱299</td>
+<td>+₱25</td>
+</tr>
+<tr>
+<td>Large</td>
+<td>₱399</td>
+<td>+₱30</td>
+<tr>
+<td>Extra Large</td>
+<td>₱499</td>
+<td>+₱35</td>
+</tr>
+</table>
+<br>
+
+<input type="button" id="submit" onclick="msg()" value="Place My Order">
+<input type="button" id="submit" onclick="msg()" value="Start Over">
+
+</body>
+</html>
